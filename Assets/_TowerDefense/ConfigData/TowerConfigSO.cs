@@ -9,7 +9,7 @@ public enum TowerType { Single, AOE }
 public class TowerConfigSO : ScriptableObject
 {
     [Header("Shared Stats")]
-    public SharedAttributesSO SharedAttributes;
+    public SharedAttributes SharedAttributes;
 
     [Header("Tower")]
     public TowerType TowerType;

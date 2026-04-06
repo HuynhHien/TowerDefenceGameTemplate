@@ -9,7 +9,7 @@ public enum UnitType { Soldier, Archer }
 public class UnitConfigSO : ScriptableObject
 {
     [Header("Shared Stats")]
-    public SharedAttributesSO SharedAttributes;
+    public SharedAttributes SharedAttributes;
 
     [Header("Unit")]
     public UnitType UnitType;

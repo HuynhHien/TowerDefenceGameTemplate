@@ -7,7 +7,7 @@ using UnityEngine;
 public class EnemyConfigSO : ScriptableObject
 {
     [Header("Shared Stats")]
-    public SharedAttributesSO SharedAttributes;
+    public SharedAttributes SharedAttributes;
 
     [Header("Enemy")]
     public float MoveSpeed = 2f;
